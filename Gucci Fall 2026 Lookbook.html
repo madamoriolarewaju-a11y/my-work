@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gucci — Fall 2026 Lookbook: The Eccentric Hour</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,800;1,6..96,400;1,6..96,800&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#e8e3dd;--ink:#0f2e22;--mute:#5d665f;--panel:#d8d1c8;
+  --green:#0f3a2a;--red:#a5121f;--gold:#c9a24b;--lt:#7a1f1a;
+  color-scheme:light;box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1a13;--ink:#efe9de;--mute:#9fa89f;--panel:#142a20;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a1a13;--ink:#efe9de;--mute:#9fa89f;--panel:#142a20;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:Jost,"Helvetica Neue",Arial,sans-serif;font-weight:300;font-size:18px;line-height:1.6;overflow-x:hidden}
+.b{font-family:"Bodoni Moda",Didot,"Times New Roman",serif;font-weight:800;line-height:.88;letter-spacing:-.03em}
+.b i{font-weight:400}
+a{color:inherit}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.web{height:14px;background:linear-gradient(var(--green) 0 33%,var(--red) 33% 66%,var(--green) 66%)}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;padding:calc(16px + env(safe-area-inset-top,0px)) 4vw 16px;color:#efe9de;mix-blend-mode:difference}
+nav a{text-decoration:none;margin-left:24px}
+/* hero */
+.hero{--mx:50%;--my:40%;position:relative;min-height:100vh;background:var(--green);color:#efe9de;overflow:hidden;padding:16vh 4vw 6vh;display:flex;flex-direction:column;justify-content:flex-end}
+.hero::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Cg fill='none' stroke='%23c9a24b' stroke-width='2'%3E%3Ccircle cx='24' cy='36' r='14'/%3E%3Ccircle cx='48' cy='36' r='14'/%3E%3C/g%3E%3C/svg%3E");
+  -webkit-mask:radial-gradient(circle 240px at var(--mx) var(--my),#000 0,transparent 100%);mask:radial-gradient(circle 240px at var(--mx) var(--my),#000 0,transparent 100%)}
+.hero h1{font-size:clamp(100px,30vw,520px);position:relative;margin-left:-.03em;animation:rise 1.4s cubic-bezier(.2,.8,.2,1) both}
+.hero h1 i{color:var(--gold)}
+@keyframes rise{from{opacity:0;transform:translateY(8%)}}
+.hero .gown{position:absolute;right:7vw;top:9vh;width:min(30vw,340px);filter:drop-shadow(0 30px 40px rgba(0,0,0,.5));--dr:#a5121f}
+.hero p{position:relative;max-width:30ch;font-size:22px;margin-bottom:3vh}
+.hero small{position:absolute;left:4vw;top:16vh;writing-mode:vertical-rl;transform:rotate(180deg);color:var(--gold);letter-spacing:.06em}
+/* intro */
+.intro{padding:18vh 4vw 8vh;display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+.intro h2{grid-column:3/13;font-size:clamp(44px,9vw,150px)}
+.intro p{grid-column:1/6;margin-top:6vh;color:var(--mute)}
+/* looks */
+.looks{padding:6vh 4vw 14vh;display:grid;grid-template-columns:repeat(12,1fr);gap:5vh 20px;align-items:start}
+.look{position:relative;overflow:hidden;cursor:pointer}
+.look svg{display:block;width:100%;height:100%;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.look:hover svg,.look:focus-visible svg{transform:scale(1.07)}
+.look figcaption{position:absolute;left:18px;bottom:16px;right:18px;color:#efe9de}
+.look figcaption .b{font-size:clamp(30px,4.2vw,64px);display:block}
+.look figcaption span:last-child{display:block;margin-top:6px;color:var(--gold)}
+.look::after{content:"";position:absolute;inset:0;border:0 solid var(--gold);transition:border-width .35s;pointer-events:none}
+.look:hover::after,.look:focus-visible::after{border-width:10px}
+.l1{grid-column:1/6;aspect-ratio:3/4.4;background:var(--green)}
+.l2{grid-column:7/13;aspect-ratio:5/4;margin-top:20vh;background:var(--red)}
+.l3{grid-column:3/8;aspect-ratio:1;margin-top:-4vh;background:#1b1b1b}
+.l4{grid-column:9/13;aspect-ratio:3/4;margin-top:12vh;background:var(--lt)}
+.l1 svg{padding:14% 22% 28%}.l2 svg{padding:8% 6% 24%}.l3 svg{padding:12% 10% 26%}.l4 svg{padding:20% 12% 26%}
+.pull{grid-column:1/13;font-size:clamp(40px,8vw,130px);padding:6vh 0 0}
+.pull i{color:var(--red)}
+/* picker */
+.pick{background:var(--panel);padding:12vh 4vw;display:grid;grid-template-columns:repeat(12,1fr);gap:20px;align-items:center}
+.pick .txt{grid-column:1/6}
+.pick h2{font-size:clamp(44px,6.5vw,100px);margin-bottom:3vh}
+.pick p{max-width:32ch;margin-bottom:4vh;color:var(--mute)}
+.sw{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:4vh}
+.sw button{font:inherit;padding:10px 20px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:background .25s,color .25s}
+.sw button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.cta{display:inline-block;background:var(--green);color:#efe9de;padding:16px 34px;text-decoration:none;border-bottom:6px solid var(--red);letter-spacing:.03em}
+.cta:hover{background:var(--red);border-color:var(--green)}
+.pick .stage{grid-column:7/13;position:relative;background:var(--green);aspect-ratio:1;display:grid;place-items:center;overflow:hidden}
+.pick .stage svg{width:84%;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.pick .stage:hover svg{transform:rotate(-4deg) scale(1.06)}
+footer{padding:12vh 4vw 8vh}
+footer .b{font-size:clamp(70px,22vw,400px);white-space:nowrap}
+footer div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--mute);margin-top:3vh}
+@media (max-width:760px){
+  .hero .gown{width:44vw;right:4vw;top:12vh}.hero small{display:none}
+  .intro h2,.intro p{grid-column:1/13}
+  .l1,.l2,.l3,.l4{grid-column:1/13;margin-top:0;aspect-ratio:1}.l1{aspect-ratio:3/4}
+  .pick .txt,.pick .stage{grid-column:1/13}
+  nav a{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="gown" viewBox="0 0 200 420">
+      <path d="M84 8L74 60Q60 104 78 146L30 404Q100 420 170 404L122 146Q140 104 126 60L116 8Q100 32 84 8Z" fill="var(--dr,#a5121f)"/>
+      <rect x="62" y="150" width="76" height="8" fill="#0f3a2a"/><rect x="62" y="158" width="76" height="8" fill="#a5121f"/><rect x="62" y="166" width="76" height="8" fill="#0f3a2a"/>
+      <circle cx="100" cy="162" r="7" fill="#c9a24b"/>
+    </symbol>
+    <symbol id="loafer" viewBox="0 0 400 160">
+      <path d="M20 118C20 96 50 84 90 80C150 72 200 40 250 46C300 52 330 80 380 96C394 100 394 118 380 124L360 130L40 130C26 130 20 126 20 118Z" fill="var(--lt,#7a1f1a)"/>
+      <path d="M30 130H366L374 146H40Z" fill="#1a1209"/>
+      <path d="M200 74C230 70 262 78 290 90" stroke="#00000055" stroke-width="3" fill="none"/>
+      <circle cx="226" cy="78" r="13" fill="none" stroke="#c9a24b" stroke-width="6"/><circle cx="254" cy="82" r="13" fill="none" stroke="#c9a24b" stroke-width="6"/><rect x="226" y="72" width="28" height="6" fill="#c9a24b"/>
+    </symbol>
+    <symbol id="bag" viewBox="0 0 300 280">
+      <path d="M96 100C96 14 204 14 204 100" fill="none" stroke="#c9a24b" stroke-width="10" stroke-linecap="round"/>
+      <path d="M26 96H274L258 256Q150 272 42 256Z" fill="var(--lt,#7a1f1a)"/>
+      <rect x="34" y="170" width="232" height="9" fill="#0f3a2a"/><rect x="34" y="179" width="232" height="9" fill="#a5121f"/><rect x="34" y="188" width="232" height="9" fill="#0f3a2a"/>
+      <circle cx="150" cy="118" r="11" fill="#c9a24b"/>
+    </symbol>
+    <symbol id="heel" viewBox="0 0 360 240">
+      <path d="M40 60C80 56 120 70 160 108C200 142 270 150 330 150L330 170C260 176 190 176 150 150C110 126 80 120 40 130Z" fill="var(--lt,#7a1f1a)"/>
+      <path d="M300 150L318 226" stroke="#c9a24b" stroke-width="14" stroke-linecap="round"/>
+      <rect x="36" y="58" width="20" height="74" fill="#c9a24b"/>
+    </symbol>
+  </defs>
+</svg>
+
+<nav><span class="b" style="font-size:22px;letter-spacing:0">Gucci</span><div><a href="#looks">Looks</a><a href="#pick">Leather</a></div></nav>
+
+<header class="hero" id="hero">
+  <small>Fall 2026 — The Eccentric Hour</small>
+  <svg class="gown" viewBox="0 0 200 420" role="img" aria-label="Red evening gown with striped sash"><use href="#gown"/></svg>
+  <p>Evening gowns, loafers and bags for people who dress as if the party started yesterday.</p>
+  <h1 class="b">Gu<i>cc</i>i</h1>
+</header>
+<div class="web"></div>
+
+<section class="intro">
+  <h2 class="b">Too much is <i>exactly</i> the right amount.</h2>
+  <p>Fall brings back the horsebit, the green and red stripe, and a silhouette that moves when you do. Four looks, made in Italy, worn loudly.</p>
+</section>
+
+<section class="looks" id="looks">
+  <figure class="look l1" tabindex="0">
+    <svg viewBox="0 0 200 420" style="--dr:#a5121f"><use href="#gown"/></svg>
+    <figcaption><span class="b">The Sash Gown</span><span>Silk, web stripe waist</span></figcaption>
+  </figure>
+  <figure class="look l2" tabindex="0">
+    <svg viewBox="0 0 400 160" style="--lt:#0f3a2a"><use href="#loafer"/></svg>
+    <figcaption><span class="b">Horsebit Loafer</span><span>Green leather, gold hardware</span></figcaption>
+  </figure>
+  <figure class="look l3" tabindex="0">
+    <svg viewBox="0 0 300 280" style="--lt:#a5121f"><use href="#bag"/></svg>
+    <figcaption><span class="b">Top Handle Bag</span><span>Rosso calfskin</span></figcaption>
+  </figure>
+  <figure class="look l4" tabindex="0">
+    <svg viewBox="0 0 200 420" style="--dr:#0f3a2a"><use href="#gown"/></svg>
+    <figcaption><span class="b">Verde Slip</span><span>Satin, bias cut</span></figcaption>
+  </figure>
+  <h2 class="b pull">Wear it <i>loud.</i></h2>
+</section>
+<div class="web"></div>
+
+<section class="pick" id="pick">
+  <div class="txt">
+    <h2 class="b" id="lname">Rosso <i>leather</i></h2>
+    <p>Pick the leather for the horsebit loafer. The shoe updates as you choose.</p>
+    <div class="sw" role="group" aria-label="Leather">
+      <button aria-pressed="true" data-c="#a5121f" data-n="Rosso">Rosso</button>
+      <button aria-pressed="false" data-c="#0f6a45" data-n="Verde">Verde</button>
+      <button aria-pressed="false" data-c="#111111" data-n="Nero">Nero</button>
+      <button aria-pressed="false" data-c="#a5683a" data-n="Cuoio">Cuoio</button>
+    </div>
+    <a class="cta" href="#">Shop the loafer</a>
+  </div>
+  <div class="stage"><svg id="loaf" viewBox="0 0 400 160" style="--lt:#a5121f" role="img" aria-label="Horsebit loafer in the selected leather"><use href="#loafer"/></svg></div>
+</section>
+<div class="web"></div>
+
+<footer>
+  <div class="b" aria-hidden="true">Fall <i>2026</i></div>
+  <div><span>Gucci Fall 2026 Lookbook</span><span>Concept design for advertising</span></div>
+</footer>
+
+<script>
+(function(){
+  var h=document.getElementById('hero');
+  h.addEventListener('pointermove',function(e){
+    var r=h.getBoundingClientRect();
+    h.style.setProperty('--mx',(e.clientX-r.left)+'px');
+    h.style.setProperty('--my',(e.clientY-r.top)+'px');
+  });
+  var L=document.getElementById('loaf'),n=document.getElementById('lname');
+  var bs=document.querySelectorAll('.sw button');
+  bs.forEach(function(b){b.addEventListener('click',function(){
+    bs.forEach(function(o){o.setAttribute('aria-pressed','false')});
+    b.setAttribute('aria-pressed','true');
+    L.style.setProperty('--lt',b.dataset.c);
+    n.innerHTML=b.dataset.n+' <i>leather</i>';
+  })});
+})();
+</script>
+
+</body>
+</html>
